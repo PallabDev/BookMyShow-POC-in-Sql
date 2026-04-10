@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Movie Booking</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-zinc-900 text-slate-100">
+    <main class="min-h-screen grid place-items-center p-6">
+      <section class="w-full max-w-md bg-slate-900/70 backdrop-blur border border-slate-700 rounded-2xl shadow-2xl p-8">
+        <h1 class="text-3xl font-bold tracking-tight">Sign In</h1>
+        <p class="mt-2 text-slate-400">Access your movie seat dashboard</p>
+        <form id="loginForm" class="mt-8 space-y-4">
+          <div>
+            <label for="email" class="block text-sm font-medium text-slate-300">Email</label>
+            <input
+              id="email"
+              type="email"
+              required
+              class="mt-2 w-full rounded-xl bg-slate-800 border border-slate-700 px-4 py-3 outline-none focus:border-emerald-400"
+              placeholder="you@example.com"
+            />
+          </div>
+          <div>
+            <label for="password" class="block text-sm font-medium text-slate-300">Password</label>
+            <input
+              id="password"
+              type="password"
+              required
+              class="mt-2 w-full rounded-xl bg-slate-800 border border-slate-700 px-4 py-3 outline-none focus:border-emerald-400"
+              placeholder="Enter your password"
+            />
+          </div>
+          <button
+            type="submit"
+            class="w-full rounded-xl bg-emerald-500 text-slate-950 font-semibold py-3 hover:bg-emerald-400 transition"
+          >
+            Login
+          </button>
+        </form>
+        <p id="message" class="mt-4 text-sm text-rose-400"></p>
+        <p class="mt-6 text-sm text-slate-400">
+          New user?
+          <a href="/signup" class="text-emerald-400 hover:text-emerald-300">Create account</a>
+        </p>
+      </section>
+    </main>
+    <script src="/js/login.js"></script>
+  </body>
+</html>
